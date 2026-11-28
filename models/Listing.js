@@ -5,39 +5,47 @@ const listingSchema = new mongoose.Schema(
   {
     serviceName: {
       type: String,
-      required: [true, 'Service or provider name is required'],
+      // Placeholder text in box
+      required: [true, 'Service provider'],
+    
       trim: true
     },
     category: {
       type: String,
+      // Placeholder text in box
       required: [true, 'Category is required'],
+       
       enum: [
         'Hardware Repair',
         'Network & Wi-Fi',
         'Cybersecurity Audit',
-        'OS & Malware Removal',
+        'OS & Malware/Virus Removal',
         'Cloud & DevOps',
         'General IT Support'
       ]
     },
     providerName: {
       type: String,
-      required: [true, 'Provider or technician name is required'],
+      // Placeholder text in box
+      required: [true, 'Provider'],
       trim: true
     },
     location: {
       type: String,
-      required: [true, 'Location or service area is required'],
+      // Placeholder text in box
+      required: [true, 'Location'],
       trim: true
     },
     hourlyRate: {
       type: Number,
-      required: [true, 'Hourly rate is required'],
+      // Placeholder text in box
+      required: [true, 'Hourly rate'],
       min: 0
     },
     contactEmail: {
       type: String,
-      required: [true, 'Contact email is required'],
+      // Placeholder text in box
+      required: [true, 'Contact email'],
       trim: true
     },
     availability: {
@@ -47,7 +55,8 @@ const listingSchema = new mongoose.Schema(
     },
     description: {
       type: String,
-      required: [true, 'Service description is required'],
+      // Placeholder text in box
+      required: [true, 'Service description'],
       trim: true
     }
   },

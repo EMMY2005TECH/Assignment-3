@@ -83,7 +83,7 @@ exports.createListing = async (req, res) => {
   }
 };
 
-// UPDATE (GET): Find an existing listing by ID and populate the Edit form
+// UPDATE: Find an existing listing by ID and populate the Edit form
 exports.showEditForm = async (req, res) => {
   try {
     const listing = await Listing.findById(req.params.id);
@@ -103,7 +103,7 @@ exports.showEditForm = async (req, res) => {
   }
 };
 
-// UPDATE (POST): Update the listing document in MongoDB
+// UPDATE: Update the listing document in MongoDB
 exports.updateListing = async (req, res) => {
   try {
     const {
@@ -140,7 +140,7 @@ exports.updateListing = async (req, res) => {
   }
 };
 
-// DELETE (POST): Permanently delete a listing after user confirms in the modal
+// DELETE: Permanently delete a listing after user confirms
 exports.deleteListing = async (req, res) => {
   try {
     await Listing.findByIdAndDelete(req.params.id);

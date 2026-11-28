@@ -3,7 +3,7 @@ const express = require('express');
 const router = express.Router();
 const directoryController = require('../controllers/directoryController');
 
-// Public Read route - lists all documents in the collection
+// lists all documents in the collection
 router.get('/', directoryController.getAllListings);
 
 // Create routes - display form and process submission
