@@ -1,0 +1,75 @@
+<%- include('partials/header') %>
+
+<!-- Full-Width Splash Banner -->
+<section class="splash-hero text-white py-5">
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <span class="badge rounded-pill bg-teal-soft text-teal px-3 py-2 mb-3 fw-semibold">
+          <i class="fa-solid fa-database me-1"></i> Live MongoDB-Powered Online Directory
+        </span>
+        <h1 class="display-4 fw-bold lh-sm mb-3">
+          Find &amp; Manage Trusted IT Support Services
+        </h1>
+        <p class="lead text-white-75 mb-4">
+          TechPulse Directory is a centralized online directory for hardware technicians, network specialists, and cybersecurity consultants. Browse active providers, publish new listings, update availability, or manage entries in real time.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="/directory" class="btn btn-teal btn-lg px-4 fw-semibold shadow-sm">
+            <i class="fa-solid fa-magnifying-glass me-2"></i> Explore Directory
+          </a>
+          <a href="/directory/add" class="btn btn-outline-light btn-lg px-4">
+            <i class="fa-solid fa-circle-plus me-2"></i> List a Service
+          </a>
+        </div>
+      </div>
+
+      <!-- Splash Quick-Stats Card -->
+      <div class="col-lg-5">
+        <div class="card splash-card border-0 shadow-lg p-4">
+          <h5 class="fw-bold text-dark mb-3">
+            <i class="fa-solid fa-chart-simple text-teal me-2"></i> Directory Snapshot
+          </h5>
+          <div class="d-flex align-items-center justify-content-between p-3 rounded bg-light mb-3">
+            <span class="text-muted fw-semibold">Active Service Listings</span>
+            <span class="fs-3 fw-bold text-teal"><%= totalListings %></span>
+          </div>
+          <ul class="list-unstyled mb-0 text-secondary small">
+            <li class="mb-2"><i class="fa-solid fa-check-circle text-teal me-2"></i> Filter providers by IT category &amp; location</li>
+            <li class="mb-2"><i class="fa-solid fa-check-circle text-teal me-2"></i> Instant Create, Edit, and Confirmed Delete</li>
+            <li><i class="fa-solid fa-check-circle text-teal me-2"></i> Backed by MongoDB Atlas &amp; Mongoose</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Feature Highlights Section -->
+<section class="container my-5">
+  <div class="row g-4 text-center">
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm p-4 directory-feature-card">
+        <div class="feature-icon mx-auto mb-3"><i class="fa-solid fa-network-wired"></i></div>
+        <h5 class="fw-bold">Categorized Listings</h5>
+        <p class="text-muted small mb-0">Browse specialized IT services from networking and cybersecurity to hardware repair and cloud support.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm p-4 directory-feature-card">
+        <div class="feature-icon mx-auto mb-3"><i class="fa-solid fa-pen-to-square"></i></div>
+        <h5 class="fw-bold">Full CRUD Control</h5>
+        <p class="text-muted small mb-0">Add new service entries, update hourly rates or availability, and safely remove outdated records.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm p-4 directory-feature-card">
+        <div class="feature-icon mx-auto mb-3"><i class="fa-solid fa-shield-halved"></i></div>
+        <h5 class="fw-bold">Cloud-Secured Data</h5>
+        <p class="text-muted small mb-0">Database credentials are isolated in environment variables while records persist live in MongoDB Atlas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>
